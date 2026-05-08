@@ -1,0 +1,69 @@
+{
+  "project_info": {
+    "project_number": "1010091534401",
+    "firebase_url": "https://muebler-app.firebaseio.com",
+    "project_id": "muebler-app",
+    "storage_bucket": "muebler-app.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1010091534401:android:704f47fa4dfc4574ba7ec0",
+        "android_client_info": {
+          "package_name": "com.example.mueblerapp20"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1010091534401-aimph2urih4vf6nh48b4nbd8p15b93od.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAg0-qHrKNc5B-RqBORYgO5BFzcUbwxB4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1010091534401-aimph2urih4vf6nh48b4nbd8p15b93od.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1010091534401:android:158fb12ca41793c8ba7ec0",
+        "android_client_info": {
+          "package_name": "com.example.pruebafirebase"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1010091534401-aimph2urih4vf6nh48b4nbd8p15b93od.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAg0-qHrKNc5B-RqBORYgO5BFzcUbwxB4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1010091534401-aimph2urih4vf6nh48b4nbd8p15b93od.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
